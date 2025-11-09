@@ -1,4 +1,4 @@
-# Zashi iOS Wallet
+# Zashi iOS Wallet - Update
 
 This is the official home of the Zashi Zcash wallet, a no-frills
 Zcash mobile wallet leveraging the [Zcash Swift SDK](https://github.com/Electric-Coin-Company/zcash-swift-wallet-sdk).
